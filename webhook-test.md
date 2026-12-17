@@ -1,0 +1,1 @@
+DiscordのPull Request通知を確認するための一時ファイルです。mainにはマージしません。
